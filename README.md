@@ -15,7 +15,7 @@ use spatial-validator when you need explicit geometric validation.
 ## Installation
 
 ```bash
-composer require longitude-one/spatial-types:^1.0.0-RC.1
+composer require longitude-one/spatial-types:^1.0.0
 ```
 
 ## Usage
