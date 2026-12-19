@@ -13,10 +13,10 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Internal\Types;
 
-use LongitudeOne\Core\Diagnostic\DiagnosticValueFormatter;
 use LongitudeOne\GeoParser\Exception\RangeException as GeoParserRangeException;
 use LongitudeOne\GeoParser\Exception\UnexpectedValueException;
 use LongitudeOne\GeoParser\Parser;
+use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
 use LongitudeOne\SpatialTypes\Exception\BadMethodCallException;
 use LongitudeOne\SpatialTypes\Exception\InvalidValueException;
 use LongitudeOne\SpatialTypes\Interfaces\PointInterface;

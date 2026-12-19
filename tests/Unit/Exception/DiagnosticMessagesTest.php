@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Tests\Unit\Exception;
 
-use LongitudeOne\Core\Enum\CoordinateDimensionEnum;
+use LongitudeOne\SpatialCore\Enum\CoordinateDimensionEnum;
 use LongitudeOne\SpatialTypes\Exception\BadMethodCallException;
 use LongitudeOne\SpatialTypes\Exception\SpatialTypeExceptionInterface;
 use LongitudeOne\SpatialTypes\Types\Dimension2\Geometry\PointImmutable;

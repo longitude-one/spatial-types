@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Factory\Dimension2\Geometry;
 
-use LongitudeOne\Core\Enum\SpatialModelEnum;
+use LongitudeOne\SpatialCore\Enum\SpatialModelEnum;
 use LongitudeOne\SpatialTypes\Interfaces\ImmutableSpatialInterface;
 use LongitudeOne\SpatialTypes\Interfaces\MutableSpatialInterface;
 use LongitudeOne\SpatialTypes\Internal\Factory\RepresentationFactory;

@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Internal\Types;
 
-use LongitudeOne\Core\Enum\GeometryTypeEnum;
+use LongitudeOne\SpatialCore\Enum\GeometryTypeEnum;
 use LongitudeOne\SpatialTypes\Interfaces\MutableLineStringInterface;
 
 /** Mutable line-string operations without geometric validation.

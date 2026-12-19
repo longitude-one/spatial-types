@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Tests\Unit\Types\Dimension3m;
 
-use LongitudeOne\Core\Enum\SpatialModelEnum;
+use LongitudeOne\SpatialCore\Enum\SpatialModelEnum;
 use LongitudeOne\SpatialTypes\Exception\BadMethodCallException;
 use LongitudeOne\SpatialTypes\Types\Dimension3m\Geography\GeographyCollectionImmutable;
 use LongitudeOne\SpatialTypes\Types\Dimension3m\Geography\LineStringImmutable as GeographicLineString;

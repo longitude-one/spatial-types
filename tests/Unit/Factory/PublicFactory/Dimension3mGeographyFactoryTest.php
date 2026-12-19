@@ -13,9 +13,9 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Tests\Unit\Factory\PublicFactory;
 
-use LongitudeOne\Core\Enum\CoordinateDimensionEnum;
-use LongitudeOne\Core\Enum\GeometryTypeEnum;
-use LongitudeOne\Core\Enum\SpatialModelEnum;
+use LongitudeOne\SpatialCore\Enum\CoordinateDimensionEnum;
+use LongitudeOne\SpatialCore\Enum\GeometryTypeEnum;
+use LongitudeOne\SpatialCore\Enum\SpatialModelEnum;
 use LongitudeOne\SpatialTypes\Factory\Dimension3m\Geography\CircularStringFactory;
 use LongitudeOne\SpatialTypes\Factory\Dimension3m\Geography\CompoundCurveFactory;
 use LongitudeOne\SpatialTypes\Factory\Dimension3m\Geography\GeographyCollectionFactory;

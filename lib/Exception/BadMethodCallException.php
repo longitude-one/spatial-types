@@ -13,8 +13,8 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Exception;
 
-use LongitudeOne\Core\Diagnostic\DiagnosticValueFormatter;
-use LongitudeOne\Core\Enum\CoordinateDimensionEnum;
+use LongitudeOne\SpatialCore\Diagnostic\DiagnosticValueFormatter;
+use LongitudeOne\SpatialCore\Enum\CoordinateDimensionEnum;
 
 /**
  * This exception is thrown when a method should not be called in a class.

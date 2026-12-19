@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Tests\Functional\Factory;
 
-use LongitudeOne\Core\Enum\SpatialModelEnum;
+use LongitudeOne\SpatialCore\Enum\SpatialModelEnum;
 use LongitudeOne\SpatialTypes\Factory\Dimension3z\Geography\CircularStringFactory;
 use LongitudeOne\SpatialTypes\Factory\Dimension3z\Geography\CompoundCurveFactory;
 use LongitudeOne\SpatialTypes\Factory\Dimension3z\Geography\GeographyCollectionFactory;

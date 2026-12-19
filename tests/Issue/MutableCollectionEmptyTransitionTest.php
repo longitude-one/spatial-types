@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Tests\Issue;
 
-use LongitudeOne\Core\Enum\SpatialModelEnum;
+use LongitudeOne\SpatialCore\Enum\SpatialModelEnum;
 use LongitudeOne\SpatialTypes\Types\Dimension2\LineString;
 use LongitudeOne\SpatialTypes\Types\Dimension2\MultiLineString;
 use LongitudeOne\SpatialTypes\Types\Dimension2\MultiPoint;
