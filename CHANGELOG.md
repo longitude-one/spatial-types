@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## 1.0.1 (2026-12-19)
+
+### 🐛 Bug Fixes — 1.0.1
+
+* Namespaces fixed ([b64d4d7](https://github.com/longitude-one/spatial-types/commit/b64d4d7657422743f1fbf147a73575a319965bf8))
+
 ## 1.0.0 (2026-12-14)
 
 ### ⚠ ⚠ BREAKING CHANGES — 1.0.0
