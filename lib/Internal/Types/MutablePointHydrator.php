@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Internal\Types;
 
-use LongitudeOne\Core\Enum\CoordinateDimensionEnum;
+use LongitudeOne\SpatialCore\Enum\CoordinateDimensionEnum;
 use LongitudeOne\SpatialTypes\Interfaces\MutablePointInterface;
 use LongitudeOne\SpatialTypes\Internal\Factory\Hydrator\CoordinatesHydrator;
 use LongitudeOne\SpatialTypes\Internal\Factory\SpatialContext;

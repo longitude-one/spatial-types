@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Internal\Types;
 
-use LongitudeOne\Core\Enum\SpatialModelEnum;
+use LongitudeOne\SpatialCore\Enum\SpatialModelEnum;
 use LongitudeOne\SpatialTypes\Exception\InvalidValueException;
 use LongitudeOne\SpatialTypes\Exception\OutOfBoundsException;
 use LongitudeOne\SpatialTypes\Interfaces\MutableCurveInterface;

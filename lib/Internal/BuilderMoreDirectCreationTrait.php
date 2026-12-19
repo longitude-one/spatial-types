@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Internal;
 
-use LongitudeOne\Core\Enum\CoordinateDimensionEnum;
+use LongitudeOne\SpatialCore\Enum\CoordinateDimensionEnum;
 use LongitudeOne\SpatialTypes\Exception\InvalidDimensionException;
 use LongitudeOne\SpatialTypes\Interfaces\MultiPolygonInterface;
 use LongitudeOne\SpatialTypes\Interfaces\PointInterface;

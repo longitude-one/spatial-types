@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Tests\Issue;
 
-use LongitudeOne\Core\Enum\CoordinateDimensionEnum;
+use LongitudeOne\SpatialCore\Enum\CoordinateDimensionEnum;
 use LongitudeOne\SpatialTypes\Exception\InvalidDimensionException;
 use LongitudeOne\SpatialTypes\Types\Dimension2 as XY;
 use LongitudeOne\SpatialTypes\Types\Dimension3m as XYM;

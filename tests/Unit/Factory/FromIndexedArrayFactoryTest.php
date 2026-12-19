@@ -13,8 +13,8 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Tests\Unit\Factory;
 
-use LongitudeOne\Core\Enum\CoordinateDimensionEnum;
-use LongitudeOne\Core\Enum\SpatialModelEnum;
+use LongitudeOne\SpatialCore\Enum\CoordinateDimensionEnum;
+use LongitudeOne\SpatialCore\Enum\SpatialModelEnum;
 use LongitudeOne\SpatialTypes\Exception\InvalidDimensionException;
 use LongitudeOne\SpatialTypes\Exception\InvalidValueException;
 use LongitudeOne\SpatialTypes\Exception\MissingValueException;

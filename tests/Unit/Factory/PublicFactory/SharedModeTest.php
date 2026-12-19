@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 namespace LongitudeOne\SpatialTypes\Tests\Unit\Factory\PublicFactory;
 
-use LongitudeOne\Core\Enum\SpatialModelEnum;
+use LongitudeOne\SpatialCore\Enum\SpatialModelEnum;
 use LongitudeOne\SpatialTypes\Factory\Dimension2\Geometry\PointFactory;
 use LongitudeOne\SpatialTypes\Factory\Dimension3m\Geography\LineStringFactory;
 use LongitudeOne\SpatialTypes\Factory\SpatialFactory;

@@ -89,7 +89,7 @@ class Issue79BuilderTest extends TestCase
     /** Surface composition rejects point components. */
     public function testWrongPatchAdditionIsRejected(): void
     {
-        $builder = SpatialBuilder::create()->dimension(\LongitudeOne\Core\Enum\CoordinateDimensionEnum::XYZ)->polyhedralSurface();
+        $builder = SpatialBuilder::create()->dimension(\LongitudeOne\SpatialCore\Enum\CoordinateDimensionEnum::XYZ)->polyhedralSurface();
         $this->expectException(SpatialTypeExceptionInterface::class);
         $this->expectExceptionMessageIsOrContains('PolygonInterface');
 
