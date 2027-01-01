@@ -12,6 +12,12 @@ Create and manipulate spatial objects such as points, lines and polygons in PHP.
 The library provides mutable and immutable types for geometric and geographic data;
 use spatial-validator when you need explicit geometric validation.
 
+## Version support
+
+Use the stable 1.x series for new applications. It receives active support through 31 December 2027
+and security fixes through 31 December 2028.
+The next major, 2.x, is forecast for 2028.
+
 ## Installation
 
 ```bash
