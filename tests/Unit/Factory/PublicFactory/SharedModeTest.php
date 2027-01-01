@@ -3,7 +3,7 @@
 /*
  * This file is part of the LongitudeOne Spatial project.
  *
- * Copyright (c) 2026 Alexandre Tranchant <alexandre.tranchant@gmail.com>
+ * Copyright (c) 2026-2027 Alexandre Tranchant <alexandre.tranchant@gmail.com>
  *
  * See LICENSE for copyright and license information.
  *
@@ -21,7 +21,6 @@ use LongitudeOne\SpatialTypes\Types\Dimension2\Geometry\PointImmutable;
 use LongitudeOne\SpatialTypes\Types\Dimension2\Point;
 use LongitudeOne\SpatialTypes\Types\Dimension3m\Geography\LineStringImmutable;
 use LongitudeOne\SpatialTypes\Types\Dimension3m\LineString;
-use PHPUnit\Framework\Attributes\PreserveGlobalState;
 use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\TestCase;
 
@@ -53,7 +52,6 @@ final class SharedModeTest extends TestCase
     }
 
     #[RunInSeparateProcess]
-    #[PreserveGlobalState(false)]
     /** Fresh Process Defaults To Immutable Without Selecting AMode. */
     public function testFreshProcessUsesImmutableDefault(): void
     {
